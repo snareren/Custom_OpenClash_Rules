@@ -14,7 +14,7 @@ DOMAIN-SUFFIX,proxmox.com
 DOMAIN-SUFFIX,home-assistant.io
 DOMAIN-SUFFIX,openwrt.org
 DOMAIN-SUFFIX,kodinerds.net
-# DOMAIN-SUFFIX,ls.apple.com
+DOMAIN-SUFFIX,doh.pubdefault
 # DOMAIN-SUFFIX,ytimg.com
 DOMAIN-SUFFIX,qichiyu.com
 DOMAIN-SUFFIX,ghcr.io
